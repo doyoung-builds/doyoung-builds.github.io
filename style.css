@@ -1,0 +1,36 @@
+@font-face{font-family:"STIX Two Text";src:url(stix-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"STIX Two Text";src:url(stix-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"STIX Two Text";src:url(stix-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--ink:#17233b;--soft:#55617a;--rule:#cfd6e2;--paper:#fff;--a:#1d55a5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.6 "STIX Two Text","Times New Roman","Noto Serif KR",serif}
+.wrap{max-width:46rem;margin:0 auto;padding-left:1.5rem;padding-right:1.5rem}
+a{color:var(--a);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+nav{border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;padding-top:1rem;padding-bottom:1rem}
+nav a{color:var(--soft);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a:first-child{color:var(--ink);font-weight:600;margin-right:auto}
+nav a[aria-current]{color:var(--ink);text-decoration:underline;text-underline-offset:.35em}
+main{padding-top:3.5rem;padding-bottom:3.5rem}
+h1{font-size:2.25rem;line-height:1.2;font-weight:400;letter-spacing:-.01em;margin:0 0 1.75rem}
+h1 span{font-size:1.25rem;letter-spacing:0;color:var(--soft);margin-left:.35rem}
+h2{font-size:1.25rem;line-height:1.3;font-weight:600;margin:2.75rem 0 1rem}
+p{margin:0 0 1.1rem}
+.photo{float:right;width:10rem;height:13rem;object-fit:cover;margin:.35rem 0 1.25rem 2rem}
+dl{display:grid;grid-template-columns:6rem minmax(0,1fr);gap:.55rem 1rem;margin:0;clear:both}
+dt{color:var(--soft)}dd{margin:0}
+ol{list-style:none;margin:0;padding:0}
+ol li{margin-bottom:1.75rem}
+.t{display:block;font-size:1.25rem;line-height:1.35;font-style:italic}
+.note{color:var(--soft);font-size:1rem}
+footer{border-top:1px solid var(--rule);color:var(--soft);font-size:1rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;padding-top:1.25rem;padding-bottom:2.5rem}
+@media(max-width:34rem){
+ main{padding-top:2.25rem}
+ nav a:first-child{flex-basis:100%}
+ .photo{float:none;display:block;margin:0 0 1.5rem}
+ dl{grid-template-columns:4.5rem minmax(0,1fr)}
+}
