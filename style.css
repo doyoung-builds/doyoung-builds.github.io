@@ -1,3 +1,4 @@
+@font-face{font-family:"Name Hangul Serif";src:url(name-ko.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+AE40,U+B3C4,U+C601}
 @font-face{font-family:"STIX Two Text";src:url(stix-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"STIX Two Text";src:url(stix-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:"STIX Two Text";src:url(stix-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
@@ -16,7 +17,7 @@ nav a:first-child{color:var(--ink);font-weight:600;margin-right:auto}
 nav a[aria-current]{color:var(--ink);text-decoration:underline;text-underline-offset:.35em}
 main{padding-top:3.5rem;padding-bottom:3.5rem}
 h1{font-size:2.25rem;line-height:1.2;font-weight:400;letter-spacing:-.01em;margin:0 0 1.75rem}
-h1 span{font-size:1.25rem;letter-spacing:0;color:var(--soft);margin-left:.35rem}
+h1 span{font-family:"Name Hangul Serif","Nanum Myeongjo",serif;font-size:1.25rem;letter-spacing:0;color:var(--soft);margin-left:.35rem}
 h2{font-size:1.25rem;line-height:1.3;font-weight:600;margin:2.75rem 0 1rem}
 p{margin:0 0 1.1rem}
 .photo{float:right;width:10rem;height:13rem;object-fit:cover;margin:.35rem 0 1.25rem 2rem}
